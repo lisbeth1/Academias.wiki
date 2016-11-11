@@ -1,4 +1,6 @@
 
+***
+
 # Proyecto en Django con Modelado para Postgres
 ## Requerimientos:
 Django
@@ -11,6 +13,7 @@ Base de Datos a modelar de ser el caso.
 Una vez creado el proyecto los comandos deben  ejecutarse dentro  del mismo
 La base de datos debe ser creada previamente o si ya la tiene  verificar ninguna relación anterior
 
+![](file:///home/lis/Escritorio/captura%209.png)
 
 ### 1. Vamos a crear el proyecto en Django con el siguiente comando:
 django-admin.py startproject miproyecto   (creamos proyecto en DJango) 
@@ -19,7 +22,7 @@ captura 2 django
 
 Vamos a ir dentro del proyecto
 
-2. Ahora vamos configurar toda la base,de acuerdo a la base a datos creada anteriorme, vamos a llenar en el settings.py del proyecto creado en la parte de:
+### 2. Ahora vamos configurar toda la base,de acuerdo a la base a datos creada anteriorme, vamos a llenar en el settings.py del proyecto creado en la parte de:
 DATABASES = 
   'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',  // linea  para postgres
@@ -35,28 +38,29 @@ mimodelo.py sera el nombre que nosotros pongamos
 
 captura 4
 
-3. python manage.py migrate  /migramos 
+### 3. python manage.py migrate  /migramos 
 si sale todo bien saldrá lo siguiente:
 captura 5
 
-4. python manage.py startapp colegio Vamos a crear la aplicacion:
+###4. python manage.py startapp colegio Vamos a crear la aplicacion:
 captura 6
-5. Crear el modelado de la nueva aplicación vamos a pasar lo de mimodelo.py a models.py de la aplicación sin los from lineas
+
+###5. Crear el modelado de la nueva aplicación vamos a pasar lo de mimodelo.py a models.py de la aplicación sin los from lineas
 captura 7
 
-6. Agregar la app en el settings.py  del proyecto en la parte de INSTALLED_APPS = ( ponemos nombre de nuestra aplicacion 'autos' 
+### 6. Agregar la app en el settings.py  del proyecto en la parte de INSTALLED_APPS = ( ponemos nombre de nuestra aplicacion 'autos' 
 captura 8
-7. python manage.py makemigrations nombreaplicacion ,vamos a crear los modelos para la aplicacion autos,si todo esta correcto saldrá lo siguiente
+### 7. python manage.py makemigrations nombreaplicacion ,vamos a crear los modelos para la aplicacion autos,si todo esta correcto saldrá lo siguiente
 captura 9
-8. python manage.py migrate 
-9. python manage.py shell (se puede hacer ya las pruebas en el shell) (opcional)
+### 8. python manage.py migrate 
+### 9. python manage.py shell (se puede hacer ya las pruebas en el shell) (opcional)
 
-10. python manage.py createsuperuser,vamos a crear el usuario y contraeña para ingresar a la aplicación que hemos hecho con modelado
+### 10. python manage.py createsuperuser,vamos a crear el usuario y contraeña para ingresar a la aplicación que hemos hecho con modelado
 captura 10 
 
-11. python manage.py runserver   (en el navegador http://127.0.0.1:8000/admin) corremos la aplicacion y vamos a abrir el enlace
+### 11. python manage.py runserver   (en el navegador http://127.0.0.1:8000/admin) corremos la aplicacion y vamos a abrir el enlace
 captura 11 
-12. Agregamos las clases en el admin
+### 12. Agregamos las clases en el admin
 
 Vamos dentro de la aplicacion vamos a admin y copiamos los modelos:asi
 from autos.models import *
@@ -69,7 +73,7 @@ admin.site.register(Vehiculos)
 Y volvemos a correr la aplicación
 Para salir solamente  hacems cntrol-c
 
-Resultado:
+## Resultado:
 captura 12
 
 Ahora si queremos que dentro de cada base de datos aparezcan los valores ingresados solamente dbeemos realizar la función def y los datos que quieren que aprezacan:
