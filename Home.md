@@ -3,22 +3,21 @@
 
 # Proyecto en Django con Modelado para Postgres
 ## Requerimientos:
-Django
-Postgres 
-Y algunas librerias como son psycopf2,virtualenv
-Base de Datos a modelar de ser el caso.
+* Django
+* Postgres 
+* Y algunas librerias como son psycopf2,virtualenv
+* Base de Datos a modelar de ser el caso.
 
 ## Desarrollo:
-####Nota: Se debe tomanr en cuenta que debe ser creado dentro de un entorno virtual  
-Una vez creado el proyecto los comandos deben  ejecutarse dentro  del mismo
+####Nota: Se debe tomanr en cuenta que debe ser creado dentro de un entorno virtual .Una vez creado el proyecto los comandos deben  ejecutarse dentro  del mismo
 La base de datos debe ser creada previamente o si ya la tiene  verificar ninguna relación anterior
-![file:///home/lis/Escritorio/captura%209.png](file:///home/lis/Escritorio/captura%209.png)
-![](file:///home/lis/Escritorio/captura%209.png)
+
+
 
 ### 1. Vamos a crear el proyecto en Django con el siguiente comando:
 django-admin.py startproject miproyecto   (creamos proyecto en DJango) 
 
-captura 2 django
+![](https://github.com/lisbeth1/Academias/blob/master/captura%202%20proyecto%20django.png)
 
 Vamos a ir dentro del proyecto
 
@@ -36,30 +35,31 @@ Con ello vamos a genererar el modelo de la base de datos agregada para ello util
 python manage.py inspectdb > mimodelo.py
 mimodelo.py sera el nombre que nosotros pongamos 
 
-captura 4
+![](https://github.com/lisbeth1/Academias/blob/master/integracion%20modelo%20captura4.png)
 
 ### 3. python manage.py migrate  /migramos 
 si sale todo bien saldrá lo siguiente:
-captura 5
+![](https://github.com/lisbeth1/Academias/blob/master/captura%205%20migracion.png)
 
 ###4. python manage.py startapp colegio Vamos a crear la aplicacion:
-captura 6
+![](https://github.com/lisbeth1/Academias/blob/master/captura%206.png)
 
 ###5. Crear el modelado de la nueva aplicación vamos a pasar lo de mimodelo.py a models.py de la aplicación sin los from lineas
-captura 7
+![](https://github.com/lisbeth1/Academias/blob/master/captura%207.png)
 
 ### 6. Agregar la app en el settings.py  del proyecto en la parte de INSTALLED_APPS = ( ponemos nombre de nuestra aplicacion 'autos' 
-captura 8
+![](https://github.com/lisbeth1/Academias/blob/master/captura%208.png)
+
 ### 7. python manage.py makemigrations nombreaplicacion ,vamos a crear los modelos para la aplicacion autos,si todo esta correcto saldrá lo siguiente
-captura 9
+![](https://github.com/lisbeth1/Academias/blob/master/captura%209.png)
 ### 8. python manage.py migrate 
 ### 9. python manage.py shell (se puede hacer ya las pruebas en el shell) (opcional)
 
 ### 10. python manage.py createsuperuser,vamos a crear el usuario y contraeña para ingresar a la aplicación que hemos hecho con modelado
-captura 10 
+![](https://github.com/lisbeth1/Academias/blob/master/captura%2010.png)
 
 ### 11. python manage.py runserver   (en el navegador http://127.0.0.1:8000/admin) corremos la aplicacion y vamos a abrir el enlace
-captura 11 
+![](https://github.com/lisbeth1/Academias/blob/master/captura%2011.png)
 ### 12. Agregamos las clases en el admin
 
 Vamos dentro de la aplicacion vamos a admin y copiamos los modelos:asi
@@ -74,12 +74,11 @@ Y volvemos a correr la aplicación
 Para salir solamente  hacems cntrol-c
 
 ## Resultado:
-captura 12
+![](https://github.com/lisbeth1/Academias/blob/master/captura%2012.png)
 
 Ahora si queremos que dentro de cada base de datos aparezcan los valores ingresados solamente dbeemos realizar la función def y los datos que quieren que aprezacan:
 
 def __unicode__ (self):
 	return "%s - %s - %s"% (self.placa, self.modelo, self.idtipov.nombretipov)
 
-captura 13
-
+![](https://github.com/lisbeth1/Academias/blob/master/caputura%2013.png)
