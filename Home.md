@@ -12,7 +12,7 @@ Base de Datos a modelar de ser el caso.
 ####Nota: Se debe tomanr en cuenta que debe ser creado dentro de un entorno virtual  
 Una vez creado el proyecto los comandos deben  ejecutarse dentro  del mismo
 La base de datos debe ser creada previamente o si ya la tiene  verificar ninguna relación anterior
-
+![file:///home/lis/Escritorio/captura%209.png](file:///home/lis/Escritorio/captura%209.png)
 ![](file:///home/lis/Escritorio/captura%209.png)
 
 ### 1. Vamos a crear el proyecto en Django con el siguiente comando:
