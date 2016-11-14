@@ -9,6 +9,7 @@
 
 ## **Desarrollo:**
 > #### Nota: Se debe tomar en cuenta que debe ser creado dentro de un entorno virtual .Una vez creado el proyecto los comandos deben  ejecutarse dentro  del mismo.La base de datos debe ser creada previamente o si ya la tiene  verificar ninguna relación anterior
+
 >Instalaciones previas:
 
  * Instalar postgres 
@@ -38,19 +39,18 @@ Si se quiere revisar lo se encuentra dentro de la base
  `psql -U nombreusuario -W -h nombrebasededatos;`
 
 Luego de ello salimos del psql `\q` despues para salir de postgres `exit`
+
  
-> Ingresar a entorno virtual y activar en este caso entorno 1:
+### 1.- Ingresar a entorno virtual y activar en este caso entorno 1:
+
  `source  /home/lis/misEntornos/entorno1/bin/activate`
 
- **Inicio:**
 
-### 1. Vamos a crear el proyecto en Django con el siguiente comando dentro del entorno virtual:
+### 2. Vamos a crear el proyecto en Django con el siguiente comando dentro del entorno virtual:
 `django-admin.py startproject miproyecto`   
+captura 1
 
-
-Ahora vamos a ir dentro del proyecto en consola.
-
-### 2.Luego vamos a configurar toda la base,de acuerdo a la base a datos creada anteriormente, llenaremos en el settings.py del proyecto creado en la parte de:
+### 2.Nos dirigimos a la carpeta donde se encuentra la aplicación  a configurar toda la base,de acuerdo a la base a datos creada anteriormente, llenaremos en el settings.py del proyecto creado en la parte de:
 > DATABASES = 
 
 >  'default': {
