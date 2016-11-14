@@ -9,32 +9,44 @@
 
 ## **Desarrollo:**
 > #### Nota: Se debe tomar en cuenta que debe ser creado dentro de un entorno virtual .Una vez creado el proyecto los comandos deben  ejecutarse dentro  del mismo.La base de datos debe ser creada previamente o si ya la tiene  verificar ninguna relación anterior
+>Instalaciones previas:
 
-### **Antes:**
-
- * Instalar un entorno virtual para correr un proyecto en Django:
- `sudo pip install virtualenv`
-
+ * Instalar postgres 
+   `sudo apt-get install postgresql`
+   `sudo apt-get install postgresql-server-dev-9.x` 
+  *Instalar python
+   `sudo apt-get install python-dev`
+   `sudo apt-get install python-setuptools`
+   
+ * Instalar el entorno virtual para correr un proyecto en Django:
+  `sudo easy install pip`
+  `sudo pip install virtualenv`
+ 
  * Dentro del Entorno instalar django:
- `pip install django==1.8`
+ `pip install django==1.8` .En este caso vamos a instalar  la versión  1.8
 
 > Para crear la base de datos o consultar:
 
 * Ingresar a Postgres 
  `sudo -i -u postgres`
 
-* Copiar de un repositorio a otro:
-`psql -U nombreusuario -W -h nombrebasededatos < base_copiar.sql;`
-
+* Migrar de un repositorio a otro:
+`psql -U nombreusuario -W -h nombrebasededatos < base_migrar.sql;`
+ 
+Si se quiere revisar lo se encuentra dentro de la base
 * Ingresar a una base de datos:
  `psql -U nombreusuario -W -h nombrebasededatos;`
+
+Luego de ello salimos del psql `\q` despues para salir de postgres `exit`
+ 
+> Ingresar a entorno virtual y activar en este caso entorno 1:
+ `source  /home/lis/misEntornos/entorno1/bin/activate`
 
  **Inicio:**
 
 ### 1. Vamos a crear el proyecto en Django con el siguiente comando dentro del entorno virtual:
 `django-admin.py startproject miproyecto`   
 
-![](https://github.com/lisbeth1/Academias/blob/master/captura%202%20proyecto%20django.png)
 
 Ahora vamos a ir dentro del proyecto en consola.
 
