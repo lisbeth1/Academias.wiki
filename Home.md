@@ -12,39 +12,50 @@
 
 >Instalaciones previas:
 
- * Instalar postgres 
+ * Instalar postgres
+ 
    `sudo apt-get install postgresql`
+
    `sudo apt-get install postgresql-server-dev-9.x` 
+
   *Instalar python
+
    `sudo apt-get install python-dev`
+
    `sudo apt-get install python-setuptools`
    
  * Instalar el entorno virtual para correr un proyecto en Django:
+
   `sudo easy install pip`
+
   `sudo pip install virtualenv`
  
  * Dentro del Entorno instalar django:
+
  `pip install django==1.8` .En este caso vamos a instalar  la versión  1.8
 
 > Para crear la base de datos o consultar:
 
 * Ingresar a Postgres 
+
  `sudo -i -u postgres`
 
 * Migrar de un repositorio a otro:
+
 `psql -U nombreusuario -W -h nombrebasededatos < base_migrar.sql;`
  
-Si se quiere revisar lo se encuentra dentro de la base
+Si se quiere revisar lo se encuentra dentro de la base:
+
 * Ingresar a una base de datos:
+
  `psql -U nombreusuario -W -h nombrebasededatos;`
 
 Luego de ello salimos del psql `\q` despues para salir de postgres `exit`
 
- 
 ### 1.- Ingresar a entorno virtual y activar en este caso entorno 1:
 
  `source  /home/lis/misEntornos/entorno1/bin/activate`
-
+![](https://github.com/lisbeth1/Academias/blob/master/captura%201.png)
 
 ### 2. Vamos a crear el proyecto en Django con el siguiente comando dentro del entorno virtual:
 `django-admin.py startproject miproyecto`   
