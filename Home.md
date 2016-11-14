@@ -59,9 +59,9 @@ Luego de ello salimos del psql `\q` despues para salir de postgres `exit`
 
 ### 2. Vamos a crear el proyecto en Django con el siguiente comando dentro del entorno virtual:
 `django-admin.py startproject miproyecto`   
-captura 1
+![](https://github.com/lisbeth1/Academias/blob/master/django3.png)
 
-### 2.Nos dirigimos a la carpeta donde se encuentra la aplicación  a configurar toda la base,de acuerdo a la base a datos creada anteriormente, llenaremos en el settings.py del proyecto creado en la parte de:
+### 3.Nos dirigimos a la carpeta donde se encuentra la aplicación  a configurar toda la base,de acuerdo a la base a datos creada anteriormente, llenaremos en el settings.py del proyecto creado en la parte de:
 > DATABASES = 
 
 >  'default': {
@@ -80,41 +80,41 @@ captura 1
 
 >    }  
 
-> Guardamos y regresamos a consola ahi vamos a generar, el modelo de la base de datos agregada para ello utilizamos el siguiente comando:
+
+### 4.- Guardamos y regresamos a consola ahi vamos a generar, el modelo de la base de datos agregada para ello utilizamos el siguiente comando:
 `python manage.py inspectdb > mimodelo.py`
+![](https://github.com/JessicaMinga/Academia-3.1/blob/master/inspect.png)
 
-![](https://github.com/lisbeth1/Academias/blob/master/integracion%20modelo%20captura4.png)
-
-### 3. Aplicamos la migración a de los modelos:
+### 5. Aplicamos la migración de los modelos:
  `python manage.py migrate`
 Si sale todo bien aparecerá lo siguiente:
 ![](https://github.com/lisbeth1/Academias/blob/master/captura%205%20migracion.png)
 
-###4.Vamos a crear la aplicación para ello utilizamos el comando:
+### 6.Vamos a crear la aplicación para ello utilizamos el comando:
  `python manage.py startapp nombreaplicacion`
 
 ![](https://github.com/lisbeth1/Academias/blob/master/captura%206.png)
 
-###5. Dentro de la nueva aplicación vamos a pasar lo de mimodelo.py a models.py de la aplicación sin los from lineas.Con el fin de tener nuestro modelado para correrlo luego dentro de la aplicación
+### 7. Dentro de la nueva aplicación vamos a pasar lo de mimodelo.py a models.py de la aplicación sin los from lineas.Con el fin de tener nuestro modelado para correrlo luego dentro de la aplicación
 
-![](https://github.com/lisbeth1/Academias/blob/master/captura%207.png)
+![](https://github.com/JessicaMinga/Academia-3.1/blob/master/mimodelo.PNG)
 
-### 6. Agregar la app en el settings.py  del proyecto en la parte de:
+### 8. Agregar la app en el settings.py  del proyecto en la parte de:
 
 > INSTALLED_APPS = ( 'autos' // ponemos nombre de nuestra aplicacion 
  
 ![](https://github.com/lisbeth1/Academias/blob/master/captura%208.png)
 
-### 7.- Para crear las nuevas migraciones con los cambios realizados ejecutmos el comando:
+### 9.- Para crear las nuevas migraciones con los cambios realizados ejecutmos el comando:
  `python manage.py makemigrations nombreaplicacion` 
 Si todo esta correcto saldrá lo siguiente:
 
 ![](https://github.com/lisbeth1/Academias/blob/master/captura%209.png)
 
-### 8. Y volvemos a aplicar,para que se realicen los cambios:
+### 10. Y volvemos a aplicar,para que se realicen los cambios:
  `python manage.py migrate`
 
-### 9. Al realizar ya todo esto vamos a crear un usario y contraseña a nuestro aplicacion para su ingreso por ello ponemos:
+### 11. Al realizar ya todo esto vamos a crear un usario y contraseña a nuestro aplicacion para su ingreso por ello ponemos:
 `python manage.py createsuperuser` .
 ![](https://github.com/lisbeth1/Academias/blob/master/captura%2010.png)
 
@@ -123,7 +123,7 @@ Si todo esta correcto saldrá lo siguiente:
 Despues en el navegador abrimos el  enlace asi como este : http://127.0.0.1:8000/admin 
 ![](https://github.com/lisbeth1/Academias/blob/master/captura%2011.png)
 
-Si nos dirigimos al enlace aun no aparecen las clases de las base de datos para esto tenemos:
+Si nos dirigimos al enlace aun no aparecen las clases de las base de datos para esto tenemos que:
 
 ### 12.Agregamos las clases en el admin. Vamos dentro de la carpeta de la aplicación vamos a admin.py  y copiamos los modelos de la  siguiente forma:
 
@@ -135,6 +135,7 @@ Si nos dirigimos al enlace aun no aparecen las clases de las base de datos para 
 > admin.site.register(Tipovehiculo)
 > admin.site.register(Vehiculos)
 
+![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15057990_1180392128706839_1708689045_n.png)
 Guardamos y  volvemos a correr la aplicación:
 Para salir solamente  hacemos control-c
 
@@ -149,4 +150,5 @@ Ahora bien si queremos que dentro de cada base de datos aparezcan los valores in
 
 Y aparecerá esto:
 
+![](https://github.com/lisbeth1/Academias/blob/master/captura%207.png)
 ![](https://github.com/lisbeth1/Academias/blob/master/caputura%2013.png)
