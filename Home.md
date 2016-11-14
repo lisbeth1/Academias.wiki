@@ -55,7 +55,7 @@ Luego de ello salimos del psql `\q` despues para salir de postgres `exit`
 ### 1.- Ingresar a entorno virtual y activar en este caso entorno 1:
 
  `source  /home/lis/misEntornos/entorno1/bin/activate`
-![](https://github.com/lisbeth1/Academias/blob/master/captura%201.png)
+![](https://github.com/lisbeth1/Academias/blob/master/entorno1.png)
 
 ### 2. Vamos a crear el proyecto en Django con el siguiente comando dentro del entorno virtual:
 `django-admin.py startproject miproyecto`   
