@@ -1,6 +1,6 @@
 
 ***
-# **Proyecto en Django para modelado de base de datos en Postgres**
+# **Ejemlo de Proyecto en Django para modelado de base de datos en Postgres con Ubuntu**
 ## **Requerimientos:**
 * Django
 * Postgres 
@@ -11,6 +11,7 @@
 > #### Nota: Se debe tomar en cuenta que debe ser creado dentro de un entorno virtual .Una vez creado el proyecto los comandos deben  ejecutarse dentro  del mismo.La base de datos debe ser creada previamente o si ya la tiene  verificar ninguna relación anterior
 
 ### **Antes:**
+
  * Instalar un entorno virtual para correr un proyecto en Django:
  `sudo pip install virtualenv`
 
